@@ -1,0 +1,19 @@
+{
+  "Name": "VPN",
+  "Type": "VPN",
+  "Gateway": "10.1.0.1",
+  "DetectSubnet": "10.1.0.0/24",
+  "InterfaceAlias": "Local Area Connection",
+  "Enabled": true,
+  "Metric": 20,
+  "Persistent": false,
+  "Monitor": {
+    "Enabled": true
+  },
+  "Summarization": {
+    "Enabled": true,
+    "Mode": "Exact",
+    "MinimumPrefixLength": 16,
+    "MaximumPrefixLength": 32
+  }
+}

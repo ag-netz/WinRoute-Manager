@@ -1,0 +1,19 @@
+{
+  "Name": "Direct LAN",
+  "Type": "DIRECT",
+  "Gateway": "192.168.0.1",
+  "InterfaceAlias": "Ethernet",
+  "DetectSubnet": "192.168.0.0/24",
+  "Enabled": true,
+  "Metric": 10,
+  "Persistent": true,
+  "Monitor": {
+    "Enabled": true
+  },
+  "Summarization": {
+    "Enabled": true,
+    "Mode": "Exact",
+    "MinimumPrefixLength": 16,
+    "MaximumPrefixLength": 32
+  }
+}

@@ -1,0 +1,58 @@
+
+# ============================================================
+# Windows Static Route Manager - Git Ignore
+# ============================================================
+
+# Runtime logs
+Logs/
+*.log
+
+# Runtime state
+State/
+managed-routes.json
+
+# Backups
+Backup/
+Backups/
+*.bak
+*.backup
+*.old
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# PowerShell temporary and history files
+*.ps1xml
+*.clixml
+ConsoleHost_history.txt
+
+# Windows operating system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Archive and package artifacts
+*.zip
+*.7z
+*.rar
+
+# Test and coverage output
+TestResults/
+coverage/
+
+# Keep project configuration and route definitions
+!Config/
+!Config/*.json
+!Routes/
+!Routes/*.csv
